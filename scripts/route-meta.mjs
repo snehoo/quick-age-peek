@@ -506,6 +506,13 @@ export const ROUTE_META = {
       },
     ],
   },
+  "/blog/golden-birthday-calculator": {
+    title: "Golden Birthday Calculator: Find Your Year and the Day",
+    description:
+      "Enter your date of birth to see the year of your golden birthday, which day of the week it falls on, and how long is left. Works for 29 February too.",
+    canonical: `${SITE}/blog/golden-birthday-calculator/`,
+    ogType: "article",
+  },
   "/blog/how-old-am-i-by-birth-year": {
     title: "How Old Am I by Birth Year? Age Table | whatismyage.me",
     description:

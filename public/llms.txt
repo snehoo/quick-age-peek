@@ -9,6 +9,7 @@
 - https://whatismyage.me/blog/what-is-a-life-clock/: If your life was a 24-hour day, what time is it? Life clock concept with formula and interactive reframe of age as time-of-day.
 - https://whatismyage.me/blog/when-will-i-be-1-billion-seconds-old/: 1 billion seconds = 31.69 years. Find your exact billion-second birthday; includes 2B and 3B milestones.
 - https://whatismyage.me/blog/birthday-twins-famous-people-born-on-your-birthday/: What does birthday twin mean? Odds of sharing a birthday, birthday paradox explained, famous examples.
+- https://whatismyage.me/blog/golden-birthday-calculator/: Golden birthday calculator. A golden birthday is when your age equals the day of the month you were born on (born on the 24th, golden at 24); birth year + day = golden year. Gives the date, weekday and countdown.
 - https://whatismyage.me/blog/what-generation-am-i/: Generation cutoff years — Gen Alpha, Gen Z, Millennial, Gen X, Boomer — with defining traits.
 - https://whatismyage.me/blog/how-many-full-moons-in-a-lifetime/: How many full moons does a person see in a lifetime? ~960–1000 over 80 years.
 - https://whatismyage.me/blog/how-many-seconds-old-am-i/: How to calculate your age in seconds — formula and lookup table.

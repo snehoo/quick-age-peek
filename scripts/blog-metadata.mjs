@@ -164,6 +164,11 @@ export function getBlogPosts() {
       description: "52+ data points on lifespan in days and weeks, time perception, life milestones, and how digital tools reshape time.",
     },
     {
+      slug: "golden-birthday-calculator",
+      title: "Golden Birthday Calculator: Find Your Year and the Day",
+      description: "Enter your date of birth to see the year of your golden birthday, which day of the week it falls on, and how long is left. Works for 29 February too.",
+    },
+    {
       slug: "how-old-am-i-by-birth-year",
       title: "How Old Am I by Birth Year? Age Table",
       description: "Your age from your birth year, for every year from 1960 to 2015, before and after your birthday, with your generation.",

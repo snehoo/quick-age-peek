@@ -263,6 +263,14 @@ const posts = [
     readTime: "8 min read",
   },
   {
+    slug: "golden-birthday-calculator",
+    tag: "Birthdays",
+    title: "Golden Birthday Calculator",
+    excerpt:
+      "Find the year you turn the same age as the day you were born on, the weekday it lands on, and how long is left.",
+    readTime: "2 min read",
+  },
+  {
     slug: "how-old-am-i-by-birth-year",
     tag: "Birth Year Guide",
     title: "How Old Am I by Birth Year? Age Table",

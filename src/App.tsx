@@ -64,6 +64,7 @@ import FreeAgeCalculatorNoAds from "./pages/blog/FreeAgeCalculatorNoAds.tsx";
 import GigaCalculatorAlternative from "./pages/blog/GigaCalculatorAlternative.tsx";
 import OmniCalculatorAlternative from "./pages/blog/OmniCalculatorAlternative.tsx";
 import HowOldByBirthYear from "./pages/blog/HowOldByBirthYear.tsx";
+import GoldenBirthday from "./pages/blog/GoldenBirthday.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 // ─────────────────────────────────────────────────────────────────
@@ -165,6 +166,8 @@ const App = () => (
           <Route path="/blog/how-people-measure-time-and-life-statistics" element={<MeasureTimeAndLifeStatistics />} />
           <Route path="/blog/how-people-measure-time-and-life-statistics/" element={<MeasureTimeAndLifeStatistics />} />
 
+          <Route path="/blog/golden-birthday-calculator" element={<GoldenBirthday />} />
+          <Route path="/blog/golden-birthday-calculator/" element={<GoldenBirthday />} />
           <Route path="/blog/how-old-am-i-by-birth-year" element={<HowOldByBirthYear />} />
           <Route path="/blog/how-old-am-i-by-birth-year/" element={<HowOldByBirthYear />} />
 
